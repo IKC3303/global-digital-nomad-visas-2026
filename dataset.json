@@ -2,7 +2,7 @@
   "metadata": {
     "provider": "oneisolve.com - Global Nomad Visa Intelligence",
     "license": "Open Data Commons Public Domain Dedication (CC0 / Open Data)",
-    "updatedAt": "2026-11-23T12:08:21.394Z",
+    "updatedAt": "2026-11-29T07:20:03.202Z",
     "totalCount": 40,
     "documentation": "https://oneisolve.com/developers",
     "canonicalUrl": "https://oneisolve.com/dataset.json"
@@ -62,7 +62,7 @@
         "currencySymbol": "€",
         "formatted": "€2,849 EUR/mo",
         "period": "month",
-        "legalFormula": "200% Spanish Minimum Wage (SMI at €1,221 in 14 payments under Real Decreto 126/2026)"
+        "legalFormula": "200% Spanish Minimum Wage (SMI at €1,221 in 14 payments through Dec 31, 2026 under Real Decreto 126/2026; €3,001/mo effective Jan 1, 2027 under Real Decreto 1013/2026)"
       },
       "stayDuration": "1 Year via embassy or 3 Years via UGE (Renewable up to 5 Years)",
       "processingTime": "20-30 business days",
@@ -84,7 +84,7 @@
       ],
       "requirements": [
         "Proof of remote employment or freelance work with non-Spanish companies for at least 3 months.",
-        "Minimum monthly income of at least 200% of the Spanish minimum wage SMI (~EUR 2,849/month or €34,188/year under Real Decreto 126/2026).",
+        "Minimum monthly income of at least 200% of the Spanish minimum wage SMI (~EUR 2,849/month or €34,188/year through Dec 31, 2026 under Real Decreto 126/2026; rising to €3,001/month or €36,008/year effective Jan 1, 2027 under Real Decreto 1013/2026).",
         "Clean criminal record check from countries of residence over the last 5 years.",
         "Comprehensive private health insurance valid in Spain with no co-payments."
       ],
@@ -530,7 +530,7 @@
         "currencySymbol": "€",
         "formatted": "€28,000 EUR/yr (~€2,333/mo)",
         "period": "year",
-        "legalFormula": "3x National Healthcare Exemption Floor"
+        "legalFormula": "3x National Healthcare Exemption Floor (€24,789.93/yr de jure under Art. 8(16) Law 537/1993; €28,000/yr consular benchmark)"
       },
       "stayDuration": "1 Year (Renewable)",
       "processingTime": "30-90 days",
@@ -546,7 +546,7 @@
         "business_owner"
       ],
       "requirements": [
-        "Minimum annual income of EUR 28,000 (approx. EUR 2,333/month) from remote work",
+        "Minimum annual income of EUR 28,000 (~EUR 2,333/month consular operational benchmark; strict statutory baseline of EUR 24,789.93/year under 3x national healthcare exemption floor)",
         "Proof of highly qualified remote employment or freelance work for at least 6 months",
         "Comprehensive health insurance covering medical treatment in Italy",
         "Proof of suitable accommodation in Italy and clean criminal record"
